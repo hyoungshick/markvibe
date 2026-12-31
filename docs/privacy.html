@@ -12,10 +12,10 @@
 <p>Google Drive에서 가져오기를 쓸 때만 Google 계정에 연결합니다.</p>
 <ul><li><b>접근하는 데이터:</b> Google의 파일 선택 창에서 사용자가 고른 파일의 이름, 형식과 내용입니다. 고르지 않은 파일에는 접근하지 않습니다.</li>
 <li><b>쓰는 목적:</b> 고른 파일을 Markvibe에서 편집할 수 있는 문서로 바꾸는 데만 씁니다. Google Drive의 파일을 고치거나 지우지 않습니다.</li>
-<li><b>저장:</b> 가져온 문서는 사용자가 정한 폴더에, 로그인 정보는 PC의 설정 폴더에 저장합니다. 게시자에게는 전송하지 않습니다.</li>
+<li><b>저장:</b> 가져온 문서는 사용자가 정한 폴더에 저장합니다. Google 로그인 정보는 파일을 받는 동안만 메모리에 두고 저장하지 않습니다. 게시자에게는 전송하지 않습니다.</li>
 <li><b>공유:</b> 광고에 쓰거나 판매하지 않습니다. 사용자가 AI 서비스를 연결해 쓰면, 가져온 문서로 AI 기능을 쓸 때 그 내용이 연결한 서비스로 전송됩니다. 자료 정리(요약, 검색어, 종류 뽑기)는 AI 서비스를 연결하면 가져온 문서의 앞부분을 자동으로 보내며, 파일 &gt; 설정에서 끌 수 있습니다. AI 서비스를 연결하지 않으면 어디에도 전송하지 않습니다.</li>
 <li><b>삭제:</b> 가져온 문서와 Markvibe 설정 폴더를 지우면 삭제됩니다. 연결은 <a href="https://myaccount.google.com/connections">Google 계정의 연결된 앱</a>에서 언제든 해제할 수 있습니다.</li></ul>
-<p>Markvibe는 Google API에서 받은 정보를 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>에 따라 다룹니다. 이전 판에서 본인의 Google Cloud 앱 정보를 등록해 쓰는 경우에는 그 앱에 허용한 읽기 권한으로 파일을 찾고 가져옵니다.</p>
+<p>Markvibe는 Google API에서 받은 정보를 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>에 따라 다룹니다. 4.25.15 이전 판에서 본인의 Google Cloud 앱을 등록해 쓰는 경우에는 그 앱에 허용한 읽기 권한으로 파일을 찾고 가져오며, 로그인 정보를 PC의 설정 폴더에 저장합니다.</p>
 <h2>그 밖에 외부로 보내는 정보</h2>
 <p>아래 정보는 해당 기능을 쓰거나 설정을 켠 경우에 사용자의 PC에서 해당 서비스로 직접 전송합니다.</p>
 <ul><li>AI 기능: 요청 내용, 고른 글, 첨부 파일과 그림을 연결한 서비스(Anthropic, OpenAI, Google, 사용자가 지정한 서비스)로 보냅니다. AI 서비스를 연결하면 가져온 자료의 앞부분을 보내 요약과 검색어를 뽑으며(설정에서 끌 수 있음), 그림 설명을 켜면 그림도 보냅니다. Ollama는 사용자 PC의 모델을 씁니다.</li>
