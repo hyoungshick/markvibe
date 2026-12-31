@@ -2868,11 +2868,11 @@ freely, subject to the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 
 ==============================================================================
-xlsxwriter 3.3.7
+xlsxwriter 3.3.8
 ==============================================================================
 BSD 2-Clause License
 
-Copyright (c) 2013-2026, John McNamara <jmcnamara@cpan.org>
+Copyright (c) 2013-2027, John McNamara <jmcnamara@cpan.org>
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
