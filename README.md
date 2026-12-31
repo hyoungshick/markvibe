@@ -4,7 +4,7 @@ Markdown으로 쓰는 문서와 발표 자료 편집기입니다. 같은 글을 
 
 ## 내려받기
 
-최신 판은 4.25.14입니다.
+최신 판은 4.25.15입니다.
 
 - **Windows**: [Markvibe-Setup.exe](https://github.com/hyoungshick/markvibe/raw/main/Markvibe-Setup.exe)를 받아 실행합니다. 관리자 권한은 필요 없습니다. 아직 서명하지 않아 Windows가 경고하면 **추가 정보 > 실행**을 누르세요.
 - **Mac** (Apple 칩, macOS 14 이상): [Markvibe-Mac.dmg](https://github.com/hyoungshick/markvibe/raw/main/Markvibe-Mac.dmg)를 받아 열고 Markvibe를 응용 프로그램 폴더로 옮깁니다. 처음 한 번은 **시스템 설정 > 개인정보 보호 및 보안**에서 **확인 없이 열기**를 누르세요.
